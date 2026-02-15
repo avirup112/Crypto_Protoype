@@ -1,0 +1,2 @@
+# This directory will contain the trained ML model
+# Run the Jupyter notebook in experiment/ to generate isolation_forest.pkl

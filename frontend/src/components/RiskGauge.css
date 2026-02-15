@@ -1,0 +1,53 @@
+.risk-gauge {
+  text-align: center;
+  padding: 20px;
+}
+
+.gauge-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.gauge-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.risk-emoji {
+  font-size: 32px;
+}
+
+.gauge-container {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.gauge-svg {
+  width: 100%;
+  height: auto;
+}
+
+.gauge-fill {
+  transition: stroke-dasharray 1s ease-in-out;
+}
+
+.gauge-score {
+  font-size: 36px;
+  font-weight: 700;
+  fill: #333;
+}
+
+.gauge-label {
+  font-size: 14px;
+  fill: #666;
+}
+
+.risk-level {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 16px;
+  letter-spacing: 2px;
+}
